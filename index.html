@@ -109,6 +109,11 @@ h2{font-family:var(--display);font-weight:600;font-size:clamp(1.55rem,5.4vw,2.4r
 [dir=rtl] .pr-desc{line-height:1.85}
 .prices-note{margin-top:clamp(14px,2.5vw,20px);font-size:.85rem;color:var(--muted)}
 .prices-note b{color:var(--ink);font-weight:600}
+.addons{display:flex;flex-wrap:wrap;gap:.35rem 1.3rem;list-style:none;margin:.55rem 0 0;padding:0;
+  font-size:.85rem;color:var(--muted)}
+.addons li{white-space:nowrap}
+.addons li:first-child{color:var(--ink);font-weight:600}
+[dir=ltr] .addons li+li{border-left:0}
 
 /* evidence from the sample report */
 .evidence{background:var(--tint)}
@@ -245,7 +250,8 @@ footer{border-top:1px solid var(--rule);padding-block:22px 38px}
       <p class="pr-desc">زائد الـ API وحتى 3 نطاقات فرعية، الأدوار والصلاحيات، ودعم 30 يوم.</p>
     </li>
   </ol>
-  <p class="prices-note"><b>نفس الشكل في كل باقة:</b> تقرير PDF، ودرجة CVSS لكل ثغرة، والدليل، وخطوات الإصلاح.<br>إضافة: إعادة اختبار 1,500 · نطاق إضافي 2,000 · تسليم 48 ساعة +40%.</p>
+  <p class="prices-note"><b>نفس الشكل في كل باقة:</b> تقرير PDF، ودرجة CVSS لكل ثغرة، والدليل، وخطوات الإصلاح.</p>
+  <ul class="addons"><li>إضافة</li><li>إعادة اختبار 1,500</li><li>نطاق إضافي 2,000</li><li>تسليم 48 ساعة +40%</li></ul>
 </div></section>
 
 <section class="section evidence"><div class="wrap evidence-grid">
@@ -340,7 +346,8 @@ footer{border-top:1px solid var(--rule);padding-block:22px 38px}
       <p class="pr-desc">Plus the API and up to three subdomains, roles and permissions, and 30 days of support.</p>
     </li>
   </ol>
-  <p class="prices-note"><b>Same shape in every package:</b> a PDF report, a CVSS score for each finding, the evidence, and the fix.<br>Add-ons: retest 1,500 · extra domain 2,000 · 48-hour delivery +40%.</p>
+  <p class="prices-note"><b>Same shape in every package:</b> a PDF report, a CVSS score for each finding, the evidence, and the fix.</p>
+  <ul class="addons"><li>Add-ons</li><li>retest 1,500</li><li>extra domain 2,000</li><li>48-hour delivery +40%</li></ul>
 </div></section>
 
 <section class="section evidence"><div class="wrap evidence-grid">
